@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hashi (Bridges) - Puzzle Collection</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back-link">← Back to Puzzles</a>
+
+        <div class="game-container">
+            <div class="game-header">
+                <div class="game-title">
+                    <h1>🌉 Hashi (Bridges)</h1>
+                    <p>Connect all islands with bridges!</p>
+                </div>
+                <div class="game-info">
+                    <div class="level-badge" id="levelBadge">Level 1</div>
+                </div>
+            </div>
+
+            <div class="puzzle-selector" id="puzzleSelector">
+                <!-- Puzzle buttons will be added dynamically -->
+            </div>
+
+            <div class="controls">
+                <button class="btn" id="checkBtn">Check Solution</button>
+                <button class="btn btn-secondary" id="resetBtn">Reset</button>
+                <button class="btn btn-secondary" id="undoBtn">Undo</button>
+                <button class="btn btn-danger" id="clearBtn">Clear All</button>
+            </div>
+
+            <div id="messageArea"></div>
+
+            <div class="game-board">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+
+            <div class="instructions">
+                <h3>How to Play:</h3>
+                <ul>
+                    <li><strong>Click between islands:</strong> Add a bridge (1 or 2 bridges maximum)</li>
+                    <li><strong>Click again:</strong> Cycle through 0, 1, or 2 bridges</li>
+                    <li><strong>Goal:</strong> Connect all islands into a single network</li>
+                </ul>
+                <h3>Rules:</h3>
+                <ul>
+                    <li>The number on each island shows how many bridges must connect to it</li>
+                    <li>Bridges can only run horizontally or vertically</li>
+                    <li>Bridges cannot cross each other</li>
+                    <li>At most 2 bridges can connect any pair of islands</li>
+                    <li>All islands must be connected in a single group</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/puzzles/hashi/puzzles.js"></script>
+    <script src="../js/puzzles/hashi/game.js"></script>
+    <script src="../js/puzzles/hashi/renderer.js"></script>
+    <script src="../js/puzzles/hashi/main.js"></script>
+</body>
+</html>
